@@ -12,8 +12,9 @@ The initial project Idea was to do something with Fashion images. Why chose this
 Project Proposal 
 ----
 
-Online shopping is a big thing. When you don’t have time to spend in the market, shopping online saves your day. But who wants to spend hours browsing for items when you already have an idea of what you want. Obviously Exploration-exploitation tradeoff. But if you know what you are looking for online, you would be happier if the e-commerce platform could return you similar results. 
-Data Wrangling
+Online shopping is a big thing. When you don’t have time to spend in the market, shopping online saves your day. But who wants to spend hours browsing for items when you already have an idea of what you want. Obviously Exploration-exploitation tradeoff. But if you know what you are looking for online, you would be happier if the e-commerce platform could return you similar results.
+ 
+Data Wrangling:-
 Downloading, exception handlings, cluster making.
 		The dataset used is at [http://www.tamaraberg.com/street2shop](http://www.tamaraberg.com/street2shop)
 
@@ -27,7 +28,7 @@ Then we are using Keras pre-trained vgg19 model to extract features from our ima
 
 After we have our vgg19 vectors calculated, we store them in a pickle file. These are of dimensions (1,4096). 
 The next step is that we prepare our training and testing data. Our training data will have the format as -
-training pairs, training_y - (Vgg19 vector of img_1, Vgg19 vector of img_2) , ( 1 or 0 - depending whether similar or not) 
+training pairs, training_y - (Vgg19 vector of img_1, Vgg19 vector of img_2) , (1 or 0 - depending whether similar or not) 
 Similarly we will have our testing data.
 The next step will be to create our siamese network. This network will take two input images and learn how similar they are.
 

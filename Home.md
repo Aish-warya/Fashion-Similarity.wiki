@@ -36,8 +36,8 @@ The next step will be to create our siamese network. This network will take two 
 In Siamese networks, we take an input image of a person and find out the encodings of that image, after that we take the same network without performing any updates on weights or biases and input a different image and again predict it’s encodings. Once our siamese network is trained, we have got the final embeddings of the image. We store these embeddings in a dictionary with keys as unique image_ids.
 
 We are now ready to use the model - 
-Download a query image and get it’s vgg19 vectors.
-Pass the vector to our siamese network and get the embedding for the query image.
-Using scipy.spatial.cdist we calculate the distances of this embedding with our final embeddings stored in dictionary.
-We return the top 10 closest embeddings and mapping it to their corresponding images we are able to find Top 10 similar dresses to our query image of dress.
-Viola! You are done.
+* Download a query image and get it’s vgg19 vectors.
+* Pass the vector to our siamese network and get the embedding for the query image.
+* Using scipy.spatial.cdist we calculate the distances of this embedding with our final embeddings stored in dictionary.
+* We return the top 10 closest embeddings and mapping it to their corresponding images we are able to find Top 10 similar dresses to our query image of dress.
+* Viola! You are done.

@@ -32,6 +32,7 @@ The next step is that we prepare our training and testing data. Our training dat
 training pairs, training_y - (Vgg19 vector of img_1, Vgg19 vector of img_2) , ( 1 or 0 - depending whether similar or not) 
 Similarly we will have our testing data.
 The next step will be to create our siamese network. This network will take two input images and learn how similar they are.
+![Structure of our Siamese Network](![image](https://user-images.githubusercontent.com/11587578/92319989-8c8cdd00-f03b-11ea-983d-ceba4be90684.png))
 
 
 

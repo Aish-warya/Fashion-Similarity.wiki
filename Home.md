@@ -17,7 +17,7 @@ Project Proposal
 Online shopping is a big thing. When you don’t have time to spend in the market, shopping online saves your day. But who wants to spend hours browsing for items when you already have an idea of what you want. Obviously Exploration-exploitation tradeoff. But if you know what you are looking for online, you would be happier if the e-commerce platform could return you similar results. 
 Data Wrangling
 Downloading, exception handlings, cluster making.
-		The dataset used is at [http://www.tamaraberg.com/street2shop]
+		The dataset used is at [http://www.tamaraberg.com/street2shop](http://www.tamaraberg.com/street2shop)
 
 
 ----

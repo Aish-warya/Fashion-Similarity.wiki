@@ -16,7 +16,8 @@ Online shopping is a big thing. When you don’t have time to spend in the marke
  
 Data Wrangling:-
 Downloading, exception handlings, cluster making.
-		The dataset used is at [http://www.tamaraberg.com/street2shop](http://www.tamaraberg.com/street2shop)
+
+The dataset used is at [http://www.tamaraberg.com/street2shop](http://www.tamaraberg.com/street2shop)
 
 
 ----
@@ -27,9 +28,11 @@ The first step is to download the dataset i.e. the pictures. This is done using 
 Then we are using Keras pre-trained vgg19 model to extract features from our images. The model is pre-trained on ImageNet dataset as described in the Keras Documentation. We are directly using it for getting features.
 
 After we have our vgg19 vectors calculated, we store them in a pickle file. These are of dimensions (1,4096). 
-The next step is that we prepare our training and testing data. Our training data will have the format as -
-training pairs, training_y - (Vgg19 vector of img_1, Vgg19 vector of img_2) , (1 or 0 - depending whether similar or not) 
-Similarly we will have our testing data.
+The next step is that we prepare our training and testing data. 
+
+Our training data will have the format as -
+`training pairs, training_y - (Vgg19 vector of img_1, Vgg19 vector of img_2) , (1 or 0 - depending whether similar or not)`, similarly we will have our testing data.
+
 The next step will be to create our siamese network. This network will take two input images and learn how similar they are.
 
 ![image](https://user-images.githubusercontent.com/11587578/92320230-9b748f00-f03d-11ea-8b90-de826168a55e.png)

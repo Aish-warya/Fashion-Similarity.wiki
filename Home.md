@@ -1,4 +1,7 @@
-Welcome to the Fashion-Similarity wiki!
+
+
+# Welcome to the Fashion-Similarity wiki!
+
 
 ----
 Initial Project Ideas -  
@@ -29,6 +32,8 @@ The next step is that we prepare our training and testing data. Our training dat
 training pairs, training_y - (Vgg19 vector of img_1, Vgg19 vector of img_2) , ( 1 or 0 - depending whether similar or not) 
 Similarly we will have our testing data.
 The next step will be to create our siamese network. This network will take two input images and learn how similar they are.
+
+
 
 In Siamese networks, we take an input image of a person and find out the encodings of that image, after that we take the same network without performing any updates on weights or biases and input a different image and again predict it’s encodings. Once our siamese network is trained, we have got the final embeddings of the image. We store these embeddings in a dictionary with keys as unique image_ids.
 

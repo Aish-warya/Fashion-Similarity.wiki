@@ -27,5 +27,6 @@ Take a query image (preferably bounded boxed), find vgg19 vector of it and pass 
 Now take the euclidean distance of this embedding with all embeddings on the dataset and get the Top k closest results.
 
 ![image](https://user-images.githubusercontent.com/11587578/93013280-96c35400-f5c4-11ea-8511-aef777e24966.png)
-
 Best First Result 
+
+![image](https://user-images.githubusercontent.com/11587578/93013308-f6216400-f5c4-11ea-9169-fc57d4b61599.png)

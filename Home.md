@@ -19,7 +19,6 @@ Downloading, exception handlings, cluster making.
 
 The dataset used is at [http://www.tamaraberg.com/street2shop](http://www.tamaraberg.com/street2shop)
 
-
 ----
 In-depth Analysis (Machine Learning) 
 ----
@@ -35,7 +34,7 @@ Our training data will have the format as -
 
 The next step will be to create our siamese network. This network will take two input images and learn how similar they are.
 
-![image](https://user-images.githubusercontent.com/11587578/92320230-9b748f00-f03d-11ea-8b90-de826168a55e.png)
+![image](https://user-images.githubusercontent.com/11587578/93022156-2ee12d80-f605-11ea-92b7-c9c22d404ebb.png)
 
 In Siamese networks, we take an input image of a person and find out the encodings of that image, after that we take the same network without performing any updates on weights or biases and input a different image and again predict it’s encodings. Once our siamese network is trained, we have got the final embeddings of the image. We store these embeddings in a dictionary with keys as unique image_ids.
 
